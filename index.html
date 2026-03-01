@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My Finance Project</h1>
+        <p>Track your investments and debt payoff!</p>
+    </header>
+
+    <section>
+        <h2>Investment Growth Calculator</h2>
+        <label>Initial Investment ($): <input type="number" id="invAmount" value="1000"></label><br>
+        <label>Annual Interest (%): <input type="number" id="invRate" value="5"></label><br>
+        <label>Years: <input type="number" id="invYears" value="10"></label><br>
+        <button onclick="calculateInvestment()">Calculate Growth</button>
+        <p id="invResult"></p>
+    </section>
+
+    <section>
+        <h2>Debt Payoff Calculator</h2>
+        <label>Debt Amount ($): <input type="number" id="debtAmount" value="5000"></label><br>
+        <label>Monthly Payment ($): <input type="number" id="debtPayment" value="200"></label><br>
+        <label>Monthly Interest (%): <input type="number" id="debtRate" value="1"></label><br>
+        <button onclick="calculateDebt()">Calculate Payoff Time</button>
+        <p id="debtResult"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
